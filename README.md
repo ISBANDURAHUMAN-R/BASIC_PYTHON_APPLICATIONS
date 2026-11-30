@@ -11,40 +11,71 @@
 ▣ Project Structure
 
 ```text
-```text
-CODSOFT_taskno_PYTHON/
-├── .github/
-│   └── workflows/
-├── assets/
-│   └── banner.png
-├── .gitignore
-├── CALCULATOR.py
-├── LICENSE
-├── PASSWORD_GENERATOR.py
-├── README.md
-├── ROCK_PAPER_SCISSOR.py
-└── TO_DO_LIST.py
-```
+*No explicit structure section.*
 ```
 
 ❖ Key Features
 
-- **To-Do List (`TO_DO_LIST.py`):** Console task manager supporting task creation, updating, deletion, and status tracking.
-- **Calculator (`CALCULATOR.py`):** Terminal arithmetic calculator executing addition, subtraction, multiplication, and division with division-by-zero handling.
-- **Password Generator (`PASSWORD_GENERATOR.py`):** Configurable password utility creating random character strings based on user-specified length and complexity.
-- **Rock Paper Scissors (`ROCK_PAPER_SCISSOR.py`):** Turn-based game against computer randomness with scorekeeping and rematch loops.
+*List features here.*
 
 ➵ Quick Start
 
-```bash
+*Fast start instructions.*
 
 ⬢ Technologies Used
 
-- **Language:** Python 3.8+
-- **Standard Library:** `random`, `string`
-- **Interface:** Command-Line Interface (CLI)
+*List tech.*
 
 ➴ System Architecture
+
+```mermaid
+graph TD
+    subgraph Suite ["CodSoft Tasks Suite"]
+        T1["TO_DO_LIST.py<br/>Tas\n\nk Manager"]
+        T2["CALCULATOR.py<br/>Ari\n\nthmetic Engine"]
+        T3["PASSWORD_GENERATOR.py\n\n<br/>Entropy\nGenera\ntor"]
+        T4["ROCK_PAPER_SCISSOR.py\n\n<br/>Game Mechanics"]
+    end
+
+    subgraph T1Logic ["To-Do Engine"]
+        T1 --> T1In["Task Input Stream"]
+        T1In --> T1Ops["Create,\nUpdate,<br/>\nDelete &\nStatus"]
+        T1Ops --> T1Mem["In-Memory<br/>Task\nS\ntore"]
+    end
+
+    subgraph T2Logic ["Calculator Engine"]
+        T2 --> T2In["Numeric\nInputs<br/>&\nOpcode"]
+        T2In --> T2Eval{"Operation<br/>+ - * /"}
+        T2Eval --> T2Div{"Zero Check"}
+        T2Div -- DivZero --> T2Err["Math Error Guard"]
+        T2Div -- Valid --> T2Res["Computed Output"]
+    end
+
+    subgraph T3Logic ["Password Generator"]
+        T3 --> T3Len["Length\n&<br/>Complex\nity"]
+        T3Len --> T3Charset["Character\nSets:<br/>\nUpper,\nLower,<br/>Dig\nits,\nPunct"]
+        T3Charset --> T3RNG["Pseudo-Random<br/>Sam\n\npler"]
+        T3RNG --> T3Pass["Generated<br/>Passwor\n\nd"]
+    end
+
+    subgraph T4Logic ["RPS Game Loop"]
+        T4 --> T4User["User Choice"]
+        T4 --> T4Bot["RNG Choice"]
+        T4User & T4Bot --> T4Judge["Outcome Evaluator"]
+        T4Judge --> T4Score["Cumulative<br/>Score\\nnTracker"]
+    end
+```
+
+```mermaid
+flowchart LR
+    Start["Select\nTarget<br/>Py\nthon\nScript"] --> Run["Run\nvia\npython<br/>in\nTe\nrminal"]
+    Run --> Input["Provide\nInteractive<\nbr/>CLI\nInputs"]
+    Input --> Process["Execute\nScript<br/>L\nogic &\nValidation"]
+    Process --> Output["Display\nResult\nor<br/>Updated\nState"]
+    Output --> Again{"Continue or<br/>Rematch?"}
+    Again -- Yes --> Input
+    Again -- No --> Exit["Exit Script"]
+```
 
 ```mermaid
 graph TD
@@ -101,7 +132,7 @@ flowchart LR
 
 ▲ Installation
 
-```bash
+*Installation steps.*
 
 ※ Developer
 
