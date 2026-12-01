@@ -1,4 +1,4 @@
-# ◈ CODSOFT — Python Programming Tasks
+# ◈ PYTHON — Programming Tasks
 
 <p align="center">
   <img src="assets/banner.png" alt="BASIC_PYTHON_APPLICATIONS Banner" width="100%">
